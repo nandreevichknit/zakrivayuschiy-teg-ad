@@ -1,1 +1,1 @@
-https://github.com/ablovdenis/zakrivayuschiy-teg-ad.git
+https://github.com/nandreevichkniit/zakrivayuschiy-teg-ad.git
